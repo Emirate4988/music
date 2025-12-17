@@ -1,0 +1,64 @@
+.parent .song-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 30px 40px;
+  text-align: center;
+  max-width: 400px;
+  width: 100%;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+  animation: fadeIn 0.5s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Song image */
+.song-card img {
+  width: 100%;
+  max-width: 280px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  transition: transform 0.3s ease;
+}
+
+.song-card img:hover {
+  transform: scale(1.05);
+}
+
+/* Song title */
+.song-card h3 {
+  font-size: 1.5rem;
+  margin: 10px 0 5px;
+  color: #1e1e2f;
+  font-weight: bold;
+}
+
+/* Artist name */
+.song-card p {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* Audio player */
+.song-card audio {
+  width: 100%;
+  outline: none;
+  border-radius: 10px;
+  background: #f4f4f4;
+}
+
+/* Loading text */
+.loading {
+  color: #fff;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

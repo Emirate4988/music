@@ -1,0 +1,93 @@
+/* Global Styles */
+
+.song-detail-page {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Back Button */
+
+.back-button {
+  background-color: #4CAF50;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.back-button:hover {
+  background-color: #3e8e41;
+}
+
+/* Error Message */
+
+.error {
+  color: #f44336;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* Song Detail Card */
+
+.song-detail-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.song-image-large {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.song-info {
+  text-align: center;
+}
+
+.song-info h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.song-info h4 {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.audio-player {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.song-info p {
+  margin-bottom: 10px;
+}
+
+/* Responsive Design */
+
+@media (min-width: 600px) {
+  .song-detail-card {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+  
+  .song-image-large {
+    margin-right: 20px;
+    margin-bottom: 0;
+  }
+  
+  .song-info {
+    text-align: left;
+  }
+}
